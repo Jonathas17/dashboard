@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- JS -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- LOGIN -->
+  <section id="login-box">
+  <div class="login-card">
+    <h2>Login</h2>
+
+    <form id="login-form">
+      <input id="login-user" placeholder="Username" autocomplete="username">
+      <input id="login-pass" type="password" placeholder="Password" autocomplete="current-password">
+
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+</section>
+
+
+
+  <!-- DASHBOARD (INTEIRO) -->
+  <div id="dashboard" style="display:none;">
+
+    <header class="header">
+      <h1>Dashboard</h1>
+      <span>Visão Geral</span>
+      <button onclick="logout()">Sair</button>
+    </header>
+
+    <main class="container">
+
+      <section class="cards">
+        <div class="card">
+          <h3>Receita</h3>
+          <p id="income">R$ 0</p>
+        </div>
+        <div class="card">
+          <h3>Despesas</h3>
+          <p id="expense">R$ 0</p>
+        </div>
+        <div class="card">
+          <h3>Saldo</h3>
+          <p id="balance">R$ 0</p>
+        </div>
+      </section>
+
+      <section class="chart-container">
+        <h2>Desempenho Mensal</h2>
+        <canvas id="chart"></canvas>
+      </section>
+
+      <section class="chart-box">
+        <h2>Transações</h2>
+        <table id="table">
+          <thead>
+            <tr>
+              <th>Tipo</th>
+              <th>Valor</th>
+              <th>Mês</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>
